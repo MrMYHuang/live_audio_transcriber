@@ -1,0 +1,6 @@
+[submodule "live_audio_transcriber_backend"]
+	path = live_audio_transcriber_backend
+	url = git@github.com:MrMYHuang/live_audio_transcriber_backend.git
+[submodule "live_audio_transcriber_frontend"]
+	path = live_audio_transcriber_frontend
+	url = git@github.com:MrMYHuang/live_audio_transcriber_frontend.git
